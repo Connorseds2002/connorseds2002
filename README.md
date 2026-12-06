@@ -40,16 +40,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/vectored-network/atmosphere/pull/2) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
-2. 💪 Opened PR [#2](https://github.com/vectored-network/atmosphere/pull/2) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
-3. 💪 Opened PR [#1](https://github.com/vectored-network/atmosphere/pull/1) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
-4. 🚀 Published release [v0.3.0](https://github.com/vectored-network/atmosphere/releases/tag/v0.3.0) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
-5. 🚀 Published release [v0.2.0](https://github.com/vectored-network/atmosphere/releases/tag/v0.2.0) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
-6. 🚀 Published release [v0.1.0](https://github.com/vectored-network/atmosphere/releases/tag/v0.1.0) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
-7. 🗣 Commented on [#174](https://github.com/ivaoaero/atmosphere/pull/174#issuecomment-7195336256) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
-8. 🎉 Merged PR [#9](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/9) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-9. 💪 Opened PR [#9](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/9) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-10. 🎉 Merged PR [#7](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/7) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+1. 🗣 Commented on [#10](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/10#issuecomment-7452233503) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+2. 💪 Opened PR [#10](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/10) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+3. 🎉 Merged PR [#2](https://github.com/vectored-network/atmosphere/pull/2) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
+4. 💪 Opened PR [#2](https://github.com/vectored-network/atmosphere/pull/2) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
+5. 💪 Opened PR [#1](https://github.com/vectored-network/atmosphere/pull/1) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
+6. 🚀 Published release [v0.3.0](https://github.com/vectored-network/atmosphere/releases/tag/v0.3.0) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
+7. 🚀 Published release [v0.2.0](https://github.com/vectored-network/atmosphere/releases/tag/v0.2.0) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
+8. 🚀 Published release [v0.1.0](https://github.com/vectored-network/atmosphere/releases/tag/v0.1.0) in [vectored-network/atmosphere](https://github.com/vectored-network/atmosphere)
+9. 🗣 Commented on [#174](https://github.com/ivaoaero/atmosphere/pull/174#issuecomment-7195336256) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
+10. 🎉 Merged PR [#9](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/9) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
 <!--END_SECTION:activity-->
 
 </details>
