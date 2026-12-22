@@ -40,16 +40,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Connorseds2002/aviyo/pull/1) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-2. ❌ Closed PR [#2](https://github.com/Connorseds2002/aviyo/pull/2) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-3. 🗣 Commented on [#2](https://github.com/Connorseds2002/aviyo/pull/2#issuecomment-7935010950) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-4. 💪 Opened PR [#2](https://github.com/Connorseds2002/aviyo/pull/2) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-5. 💪 Opened PR [#1](https://github.com/Connorseds2002/aviyo/pull/1) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-6. ❌ Closed PR [#174](https://github.com/ivaoaero/atmosphere/pull/174) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
-7. 🗣 Commented on [#174](https://github.com/ivaoaero/atmosphere/pull/174#issuecomment-7916891400) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
-8. 🎉 Merged PR [#11](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/11) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-9. 🗣 Commented on [#11](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/11#issuecomment-7884426111) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-10. 🗣 Commented on [#11](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/11#issuecomment-7881186475) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+1. 🎉 Merged PR [#3](https://github.com/Connorseds2002/aviyo/pull/3) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+2. 💪 Opened PR [#3](https://github.com/Connorseds2002/aviyo/pull/3) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+3. 🎉 Merged PR [#1](https://github.com/Connorseds2002/aviyo/pull/1) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+4. ❌ Closed PR [#2](https://github.com/Connorseds2002/aviyo/pull/2) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+5. 🗣 Commented on [#2](https://github.com/Connorseds2002/aviyo/pull/2#issuecomment-7935010950) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+6. 💪 Opened PR [#2](https://github.com/Connorseds2002/aviyo/pull/2) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+7. 💪 Opened PR [#1](https://github.com/Connorseds2002/aviyo/pull/1) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+8. ❌ Closed PR [#174](https://github.com/ivaoaero/atmosphere/pull/174) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
+9. 🗣 Commented on [#174](https://github.com/ivaoaero/atmosphere/pull/174#issuecomment-7916891400) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
+10. 🎉 Merged PR [#11](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/11) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
 <!--END_SECTION:activity-->
 
 </details>
