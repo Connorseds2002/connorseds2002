@@ -40,16 +40,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#177](https://github.com/ivaoaero/atmosphere/pull/177) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
-2. 🎉 Merged PR [#3](https://github.com/Connorseds2002/aviyo/pull/3) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-3. 💪 Opened PR [#3](https://github.com/Connorseds2002/aviyo/pull/3) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-4. 🎉 Merged PR [#1](https://github.com/Connorseds2002/aviyo/pull/1) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-5. ❌ Closed PR [#2](https://github.com/Connorseds2002/aviyo/pull/2) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-6. 🗣 Commented on [#2](https://github.com/Connorseds2002/aviyo/pull/2#issuecomment-7935010950) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-7. 💪 Opened PR [#2](https://github.com/Connorseds2002/aviyo/pull/2) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-8. 💪 Opened PR [#1](https://github.com/Connorseds2002/aviyo/pull/1) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
-9. ❌ Closed PR [#174](https://github.com/ivaoaero/atmosphere/pull/174) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
-10. 🗣 Commented on [#174](https://github.com/ivaoaero/atmosphere/pull/174#issuecomment-7916891400) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
+1. 💪 Opened PR [#12](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/12) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+2. 💪 Opened PR [#177](https://github.com/ivaoaero/atmosphere/pull/177) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
+3. 🎉 Merged PR [#3](https://github.com/Connorseds2002/aviyo/pull/3) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+4. 💪 Opened PR [#3](https://github.com/Connorseds2002/aviyo/pull/3) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+5. 🎉 Merged PR [#1](https://github.com/Connorseds2002/aviyo/pull/1) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+6. ❌ Closed PR [#2](https://github.com/Connorseds2002/aviyo/pull/2) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+7. 🗣 Commented on [#2](https://github.com/Connorseds2002/aviyo/pull/2#issuecomment-7935010950) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+8. 💪 Opened PR [#2](https://github.com/Connorseds2002/aviyo/pull/2) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+9. 💪 Opened PR [#1](https://github.com/Connorseds2002/aviyo/pull/1) in [Connorseds2002/aviyo](https://github.com/Connorseds2002/aviyo)
+10. ❌ Closed PR [#174](https://github.com/ivaoaero/atmosphere/pull/174) in [ivaoaero/atmosphere](https://github.com/ivaoaero/atmosphere)
 <!--END_SECTION:activity-->
 
 </details>
