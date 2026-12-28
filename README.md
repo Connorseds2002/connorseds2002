@@ -40,16 +40,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#16](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/16) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-2. 💪 Opened PR [#16](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/16) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-3. 🎉 Merged PR [#14](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/14) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-4. 🎉 Merged PR [#13](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/13) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-5. 🎉 Merged PR [#12](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/12) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-6. 🎉 Merged PR [#15](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/15) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-7. 🗣 Commented on [#13](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/13#issuecomment-8117285198) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-8. 💪 Opened PR [#15](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/15) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-9. 💪 Opened PR [#14](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/14) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-10. 💪 Opened PR [#13](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/13) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+1. 🎉 Merged PR [#17](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/17) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+2. 💪 Opened PR [#17](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/17) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+3. 🎉 Merged PR [#5](https://github.com/Connorseds2002/ivao-staff-mcp/pull/5) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
+4. 💪 Opened PR [#5](https://github.com/Connorseds2002/ivao-staff-mcp/pull/5) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
+5. 🎉 Merged PR [#16](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/16) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+6. 💪 Opened PR [#16](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/16) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+7. 🎉 Merged PR [#14](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/14) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+8. 🎉 Merged PR [#13](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/13) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+9. 🎉 Merged PR [#12](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/12) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+10. 🎉 Merged PR [#15](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/15) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
 <!--END_SECTION:activity-->
 
 </details>
