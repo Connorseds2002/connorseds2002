@@ -40,16 +40,16 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#7](https://github.com/Connorseds2002/ivao-staff-mcp/pull/7) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
-2. 🎉 Merged PR [#20](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/20) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-3. 💪 Opened PR [#20](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/20) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-4. 🎉 Merged PR [#18](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/18) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-5. 💪 Opened PR [#18](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/18) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-6. 🎉 Merged PR [#17](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/17) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-7. 💪 Opened PR [#17](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/17) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
-8. 🎉 Merged PR [#5](https://github.com/Connorseds2002/ivao-staff-mcp/pull/5) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
-9. 💪 Opened PR [#5](https://github.com/Connorseds2002/ivao-staff-mcp/pull/5) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
-10. 🎉 Merged PR [#16](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/16) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+1. 🎉 Merged PR [#8](https://github.com/Connorseds2002/ivao-staff-mcp/pull/8) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
+2. 💪 Opened PR [#8](https://github.com/Connorseds2002/ivao-staff-mcp/pull/8) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
+3. 🎉 Merged PR [#7](https://github.com/Connorseds2002/ivao-staff-mcp/pull/7) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
+4. 💪 Opened PR [#7](https://github.com/Connorseds2002/ivao-staff-mcp/pull/7) in [Connorseds2002/ivao-staff-mcp](https://github.com/Connorseds2002/ivao-staff-mcp)
+5. 🎉 Merged PR [#20](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/20) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+6. 💪 Opened PR [#20](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/20) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+7. 🎉 Merged PR [#18](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/18) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+8. 💪 Opened PR [#18](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/18) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+9. 🎉 Merged PR [#17](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/17) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
+10. 💪 Opened PR [#17](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles/pull/17) in [Connorseds2002/IVAO-US-Legacy-sectorfiles](https://github.com/Connorseds2002/IVAO-US-Legacy-sectorfiles)
 <!--END_SECTION:activity-->
 
 </details>
